@@ -1,0 +1,35 @@
+{
+  "showGettingStartedBanner": false,
+  "hasMigratedDailyNoteSettings": false,
+  "hasMigratedWeeklyNoteSettings": false,
+  "daily": {
+    "format": "YYYY/YYYY-MM/YYYY-MM-DD",
+    "template": "3. Resources/Attachment/Utility/Peridoc Note Templete/Daily Notes Template.md",
+    "folder": "0. Periodic Notes",
+    "enabled": true
+  },
+  "weekly": {
+    "format": "YYYY/YYYY-MM/YYYY-[W]ww",
+    "template": "",
+    "folder": "0. Periodic Notes",
+    "enabled": true
+  },
+  "monthly": {
+    "format": "YYYY-MM/YYYY-MM",
+    "template": "",
+    "folder": "0. Periodic Notes",
+    "enabled": true
+  },
+  "quarterly": {
+    "format": "YYYY/YYYY-[Q]Q",
+    "template": "",
+    "folder": "0. Periodic Notes",
+    "enabled": true
+  },
+  "yearly": {
+    "format": "YYYY/YYYY",
+    "template": "",
+    "folder": "0. Periodic Notes",
+    "enabled": true
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "main": {
+    "id": "8a6b8d023d5fcb96",
+    "type": "split",
+    "children": [
+      {
+        "id": "638a145271ca9e6c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "16b7978eabbaab28",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🗄️ Completed tasks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🗄️ Completed tasks"
+            }
+          },
+          {
+            "id": "d68842538eb3507f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "-1. Capture/Spring Security/SpringSecurity OAuth2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SpringSecurity OAuth2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0282303a99e78455",
+    "type": "split",
+    "children": [
+      {
+        "id": "c80b1b0e73e1bf67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "55eced498f712238",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8e5c04e6219b69f1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#springsecurity",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b30b54105997137d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fd3d63df30b8c4f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb3396af37b2fd1c",
+        "type": "tabs",
+        "dimension": 34.70873786407767,
+        "children": [
+          {
+            "id": "15e48554a7f3a5ff",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      },
+      {
+        "id": "0e7803df207645dc",
+        "type": "tabs",
+        "dimension": 65.29126213592234,
+        "children": [
+          {
+            "id": "ef28cf274dcb9800",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "2455cc8977ecb909",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "bd4bc0d182112b19",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "aba0dc17e4d2e6a6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "🗄️ Completed tasks.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 🗄️ Completed tasks"
+            }
+          },
+          {
+            "id": "4dafe2bbff48c882",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "-1. Capture/Spring Security/SpringSecurity.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for SpringSecurity"
+            }
+          },
+          {
+            "id": "b6014d885129e0f5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 287.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": true,
+      "graph:Open graph view": true,
+      "command-palette:Open command palette": true,
+      "templater-obsidian:Templater": false,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "16b7978eabbaab28",
+  "lastOpenFiles": [
+    "🗃️ Projects list.md",
+    "📝 Next actions list.md",
+    "✅ Tasks.md",
+    "-1. Capture/testttt.md",
+    "-1. Capture/Spring Security/SpringSecurity.md",
+    "-1. Capture/Spring Security/ttttt.md",
+    "-1. Capture/Spring Security/SpringSecurity OAuth2.md",
+    "2. Area/Full Stack/Java/SpringSecurity",
+    "-1. Capture/Spring Security/SpringSecurity--三更草堂.md",
+    "-1. Capture/Untitled.md",
+    "-1. Capture/ttt.md",
+    "🗄️ Completed tasks.md",
+    "-1. Capture/ttttt.md",
+    "-1. Capture/testtt.md",
+    "-1. Capture/t.md",
+    "3. Resources/Attachment/Utility/Templates/New note 2.md",
+    "3. Resources/Attachment/Utility/Scripts/Templater/_init_template 2.js",
+    "-1. Capture/testfile.md",
+    "3. Resources/Attachment/image/image-20211214144425527.png",
+    "-1. Capture/Untitled 1.md",
+    "-1. Capture/SpringBoot 三更草堂.md",
+    "3. Resources/Attachment/image/image-20211222110249727.png",
+    "3. Resources/Attachment/image/image-20211222110238165.png",
+    "3. Resources/Attachment/image/image-20211219121555979.png",
+    "3. Resources/Attachment/image/image-20211216123945882.png",
+    "3. Resources/Attachment/image/image-20211215095331510.png",
+    "3. Resources/Attachment/image/image-20211215094003288.png",
+    "3. Resources/Attachment/image/image-20211215093906256.png",
+    "3. Resources/Attachment/image/image-20211214151515385.png",
+    "3. Resources/Attachment/image/image-20211214150315167.png",
+    "-1. Capture/Spring Security/img",
+    "-1. Capture/Spring Security",
+    "-1. Capture/2025-11-18 07꞉05꞉22.md",
+    "-1. Capture/2025-11-18 07꞉05꞉04.md",
+    "-1. Capture/Ttttt.md",
+    "Untitled.md",
+    "-1. Capture/Untitled 4.base",
+    "-1. Capture/Untitled 3.base",
+    "-1. Capture/Untitled 2.base",
+    "-1. Capture/Untitled 1.base",
+    "-1. Capture/Untitled.base",
+    "1. Projects/sgblog.md",
+    "0. Periodic Notes/2025/2025-11/2025-11-10.md",
+    "0. Periodic Notes/2025/2025-11",
+    "1. Projects/flink1.17.md",
+    "1. Projects/Untitled.md"
+  ]
+}

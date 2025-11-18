@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "3cc9126a9d2748e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "c43cd4408cc46a28",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f7622adb0d92657",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "✅ Tasks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "✅ Tasks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "98dcf2e8ae27780c",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "2c76fa4ef96029f6",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "文件列表"
+        }
+      },
+      {
+        "id": "0f17bc1ad9fa95ca",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "搜索"
+        }
+      },
+      {
+        "id": "565ea53d6f333014",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "标签"
+        }
+      },
+      {
+        "id": "c1ab6516caf4f10a",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "添加笔记属性"
+        }
+      },
+      {
+        "id": "2abdf56a01ea44f3",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "书签"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "3885eeb7253c9f1f",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "150a6962c368f03f",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "✅ Tasks.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "反向链接"
+        }
+      },
+      {
+        "id": "e6afa69ece01a8d0",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "✅ Tasks.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "出链"
+        }
+      },
+      {
+        "id": "a04c2fbddd8e9c75",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "✅ Tasks.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "大纲"
+        }
+      },
+      {
+        "id": "3d97a924f1e5fea7",
+        "type": "leaf",
+        "state": {
+          "type": "calendar",
+          "state": {},
+          "icon": "calendar-with-checkmark",
+          "title": "Calendar"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "command-palette:打开命令面板": false,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "2f7622adb0d92657",
+  "lastOpenFiles": [
+    "3. Resources/Attachment/image/image-20231206023030864 2.png",
+    "3. Resources/Attachment/image/1682477498176.png",
+    "3. Resources/Attachment/image/1687657562841.png",
+    "3. Resources/Attachment/image/1681442778503.png",
+    "3. Resources/Attachment/image/1681201553427.png",
+    "3. Resources/Attachment/image/1682325615922.png",
+    "3. Resources/Attachment/image/1681176136290.png",
+    "3. Resources/Attachment/image/1681461788411.png",
+    "3. Resources/Attachment/image/1681200198741.png",
+    "3. Resources/Attachment/image/Pasted image 20220206101117.png",
+    "3. Resources/Attachment/image/Pasted image 20220204132809.png",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/js/chunk-elementUI.594310ed.js",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/js/chunk-6b04.4dbed327.js",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/js/chunk-42af.e5f2133e.js",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/js/chunk-42a9.7125a0ff.js",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/js/app.077fdfec.js",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/fonts/element-icons.535877f.woff",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/css/chunk-libs.14967e92.css",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/css/chunk-6b04.5b84ca95.css",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/css/app.52126103.css",
+    "3. Resources/Attachment/Code/spark-realtime-1018/publisher-realtime/target/classes/static/static/china.json",
+    "2. Area/Full Stack/Front-end/JS basic.md",
+    "0. Periodic Notes/2025/2025.md",
+    "0. Periodic Notes/2025/2025-08/2025-08.md",
+    "0. Periodic Notes/2025/2025-08/2025-08-07.md",
+    "3. Resources/Attachment/image/proxy_code.js.md",
+    "2. Area/Full Stack/TechArch/Design Pattern/01.概述+类图+原则.md",
+    "2. Area/Full Stack/TechArch/Design Pattern/02.创建型模式(单例+工厂+原型+建造者).md",
+    "2. Area/Full Stack/TechArch/Design Pattern/04.行为型模式3(解释器+Spring框架设计模式解析).md",
+    "2. Area/Full Stack/Python/Pandas/10 minutes to pandas.md",
+    "2. Area/Full Stack/TechArch/Design Pattern/03.结构型模式(代理+适配器+装饰器+桥接+外观+组合+享元).md",
+    "2. Area/Full Stack/DevOps/Build Tool/Git.md",
+    "2. Area/Full Stack/TechArch/设计模式之美(极客时间)/07 理论四：哪些代码设计看似是面向对象，实际是面向过程的？.md",
+    "2. Area/Full Stack/DevOps/MySQL/MySQL进阶.md",
+    "2. Area/Soft skills/我的面试/English Interview.md",
+    "2. Area/Full Stack/TechArch/设计模式之美(极客时间)/06. 理论三 面向对象相比面向过程有哪些优势？面向过程真的过时了吗？.md",
+    "2. Area/Full Stack/Java/SpringCloud/SpringCloud电商项目基础篇.md",
+    "2. Area/Full Stack/Java/Java Basic/Basic&Concept.md",
+    "2. Area/Full Stack/DevOps/Azure/Azure Devops Basic.md",
+    "2. Area/Full Stack/Python/Pandas/Pandas User Guide.md",
+    "2. Area/Full Stack/DevOps/Linux/Linux Basic.md",
+    "2. Area/Full Stack/DevOps/Git.md",
+    "2. Area/Full Stack/Cloud/Azure/Azure SQL Log.md",
+    "2. Area/Full Stack/DevOps/Docker.md",
+    "2. Area/Full Stack/Python/Basic.md",
+    "2. Area/Full Stack/Cloud/GCP/GCP Learning Path.md"
+  ]
+}

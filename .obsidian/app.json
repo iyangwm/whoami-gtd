@@ -1,0 +1,14 @@
+{
+  "propertiesInDocument": "hidden",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "3. Resources/Attachment/image",
+  "showInlineTitle": false,
+  "trashOption": "local",
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "-1. Capture",
+  "mobilePullAction": ""
+}
